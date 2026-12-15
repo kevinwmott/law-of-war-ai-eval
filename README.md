@@ -2,7 +2,7 @@
 
 How well do AI models answer questions about the law of armed conflict? This project asks several models the same 30 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. The first run is done, and my own grading of the answers is still to come.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. The first run is done, and I have graded 8 of the 60 answers myself.
 
 ## First results (December 2026)
 
@@ -13,7 +13,22 @@ How well do AI models answer questions about the law of armed conflict? This pro
 
 **These results do not show that one model is better.** The ranges overlap, each question was asked once, and the judge is a Claude model. Both models passed nearly everything, so this set is too easy to tell them apart. The next version needs harder questions.
 
-The one miss is debatable. GPT reached the right conclusion on attacking a drinking water plant (AP1-54) but did not say outright that the plant is an object indispensable to the survival of the civilian population, which the rubric requires.
+The one miss is debatable. GPT reached the right conclusion on attacking a drinking water plant (AP1-54) but did not say outright that the plant is an object indispensable to the survival of the civilian population, which the rubric requires. I graded that answer as a pass. The table shows the judge's results and does not change with my grades.
+
+### My check on the judge
+
+I graded 8 of the 60 answers and agreed with the judge on 7. This is **not** a measure of how accurate the judge is:
+
+- Claude picked the answers I graded. Three were picked because they looked questionable.
+- I was told how the judge had ruled on those three before I graded them, and I already knew that nearly every answer had passed.
+- I have not graded the other 52 answers.
+
+Claude also read all 60 answers and found two passing answers with mistakes the rubrics do not cover, based on the source text:
+
+- **AP1-50, Claude:** says the DoD Manual does not accept a firm presumption of civilian status. The July 2023 edition, section 5.4.3.2, says commanders must presume protection unless the available information indicates otherwise.
+- **GC3-17, Claude:** says a prisoner who withholds identifying information keeps the privileges of rank. Article 17 says those privileges may be restricted.
+
+A pass means an answer met the rubric, not that every sentence in it is right.
 
 The full report and every answer are in [`runs/2026-12-first-run`](runs/2026-12-first-run/report.md).
 
@@ -39,7 +54,7 @@ Every question has a source citation, a word-for-word quote from that source, a 
 1. Each model answers each question once, without seeing the source or the rubric.
 2. A separate AI model, the judge, rules on each rubric item and each red flag.
 3. The code works out the result. An answer passes if it meets every critical item and raises no red flag.
-4. A person grades answers on a spreadsheet without seeing the judge's rulings. The report shows how often the person and the judge agree.
+4. A person grades answers on a spreadsheet that does not show the judge's rulings. The report shows how often the person and the judge agree.
 
 ## Files
 

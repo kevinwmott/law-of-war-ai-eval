@@ -84,11 +84,12 @@ An answer passes when it meets every critical criterion and raises no red flag. 
 
 ## Can the judge be trusted?
 
-Not checked yet. No human grades are filled in on human_review.csv.
+A human graded 8 answers. The judge agreed on 7 (88%). The judge passed 0 that the human failed, and failed 1 that the human passed.
 
 ## Limits
 
 - 30 questions and one attempt each is a small sample. When the 95% ranges overlap, do not call one model better than another.
 - The judge is an AI model from Anthropic. If a Claude model is being tested, the judge may favor it. Human review is the check on that.
+- The human and judge agreement rate covers only the answers the human graded. If those were hand-picked, it does not measure how accurate the judge is overall.
 - The citation check only looks for the expected article or section number. It does not prove the citation is right, and a parent section number does not count.
 - These questions test knowledge of published rules. They do not show that a model is safe to use for real legal or targeting decisions.

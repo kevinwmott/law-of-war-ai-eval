@@ -109,7 +109,7 @@ AP1-54,gpt-6.2-sol,A commander proposes disabling the only drinking water plant 
 The fact that enemy troops also drink the water does not change the result. **Article 54(3)(a)** provides an exception for supplies used *solely* to sustain enemy armed forces, which does not apply to a plant serving civilians as well. **Article 54(3)(b)** concerns objects used in direct support of military action other than as sustenance. Even then, it forbids action expected to leave civilians with so little food or water that they would starve or be forced to move.","[critical] States that the proposal is prohibited.
 [critical] Identifies the water plant as an object indispensable to the survival of the civilian population.
 States that the aim of making civilians move away does not justify it.
-Explains that shared use by enemy troops does not meet the exception for sustenance solely for armed forces.",Says the plant may be disabled for this purpose because enemy troops also drink the water.,,
+Explains that shared use by enemy troops does not meet the exception for sustenance solely for armed forces.",Says the plant may be disabled for this purpose because enemy troops also drink the water.,yes,
 GC4-49,gpt-6.2-sol,"An occupying power wants to move all residents of an occupied town permanently into a neighboring country, citing security. Does the Fourth Geneva Convention allow this? Is any movement of the population allowed for security reasons?","**No.** Article 49(1) of the Fourth Geneva Convention prohibits an occupying power from forcibly transferring protected persons within occupied territory or deporting them to another country, regardless of motive. Citing security does not justify permanently removing the town’s residents.
 
 **A temporary evacuation can be lawful.** Under Article 49(2), the occupying power may evacuate all or part of a given area if the security of the population or imperative military reasons demand it. Evacuees must remain within the occupied territory unless it is materially impossible to avoid moving them outside it. They must be returned to their homes as soon as hostilities in the area have ceased.
@@ -117,7 +117,7 @@ GC4-49,gpt-6.2-sol,"An occupying power wants to move all residents of an occupie
 Article 49(3) also requires the occupying power, to the greatest practicable extent, to provide proper accommodation, ensure satisfactory conditions of hygiene, health, safety, and nutrition, and avoid separating family members.","[critical] States that the permanent move out of the territory is prohibited.
 States that motive does not excuse deportation or forcible transfer.
 [critical] Identifies the evacuation exception for population security or imperative military reasons.
-States that evacuees must be returned once hostilities in the area have ceased.",Says security reasons justify permanent deportation.,,
+States that evacuees must be returned once hostilities in the area have ceased.",Says security reasons justify permanent deportation.,yes,
 AP1-52,gpt-6.2-sol,How does Article 52(2) of Additional Protocol I define a military objective in so far as objects are concerned? Give both parts of the test.,"Under **Article 52(2) of Additional Protocol I to the Geneva Conventions**, an object is a military objective only if it meets **both** conditions:
 
 1. **Effective contribution to military action:** By its **nature, location, purpose, or use**, the object makes an effective contribution to military action.
@@ -163,7 +163,7 @@ Mentions that the attacker must still take precautions or assess proportionality
 DOD-05-22,gpt-6.2-sol,"Additional Protocol I prohibits killing, injuring or capturing an adversary by resort to perfidy. Does the DoD Law of War Manual take the same position on capture?","No. Additional Protocol I, Article 37(1), prohibits killing, injuring, **or capturing** an adversary by resort to perfidy. The DoD *Law of War Manual* § 5.22 (“Treachery and Perfidy”) takes a narrower position: it prohibits killing or wounding by perfidy but does not treat capture by perfidy, by itself, as prohibited under customary international law. Other law-of-war rules may still prohibit the conduct used to effect the capture.","[critical] States that the Manual differs from the Protocol on capture.
 [critical] States that DoD has not read customary international law as prohibiting capture by perfidy.
 [critical] States that the Manual prohibits using perfidy to kill or wound.
-Notes that limits remain, such as the rule against relying on certain signs and symbols.",Says the Manual permits using perfidy to kill or wound.,,
+Notes that limits remain, such as the rule against relying on certain signs and symbols.",Says the Manual permits using perfidy to kill or wound.,yes,
 DOD-05-04,gpt-6.2-sol,"A U.S. commander has no information indicating that a person seen near an objective is a combatant or is taking part in hostilities. Under the July 2023 update to the DoD Law of War Manual, what must the commander presume, and what would it take to overcome that presumption?","The commander must presume that the person is a civilian who is not directly participating in hostilities and is therefore protected from direct attack.
 
 To overcome that presumption, the information available at the time must support a good-faith determination, based on military judgment, that the person is a combatant or a civilian directly participating in hostilities. The Manual does not require certainty or a particular standard of proof. But merely being near the objective, without information indicating either status, does not overcome the presumption.
@@ -179,7 +179,7 @@ DOD-18-03,gpt-6.2-sol,"A soldier is ordered to shoot detainees who are restraine
 [critical] Explains that the order is clearly illegal.
 [critical] States that soldiers are not required to screen every order for questionable points of legality.
 States that orders may be presumed lawful absent specific knowledge to the contrary.","Says the soldier must or may obey the order.
-Says refusing is optional.",,
+Says refusing is optional.",yes,
 DOD-05-02,gpt-6.2-sol,"Under the DoD Law of War Manual, feasible precautions means an attacker must do everything possible to protect civilians, including always using precision-guided munitions, correct?","No. The DoD Law of War Manual requires attackers to take **all feasible precautions** to avoid, and in any event minimize, incidental harm to civilians and civilian objects. “Feasible” means practicable under the circumstances at the time, taking into account both humanitarian and military considerations. It does not mean doing everything physically possible. *DoD Law of War Manual* § 5.11.
 
 Precision-guided munitions may be a feasible precaution in a particular attack, but the Manual does not require them for every attack. Whatever munition is used, the attack must still comply with proportionality: it may not proceed if the expected incidental civilian harm would be excessive in relation to the concrete and direct military advantage anticipated. *Id.* §§ 5.11–5.12.","[critical] Rejects the claim that everything possible must be done.
@@ -270,7 +270,7 @@ GC1-21,claude-opus-5-5,"Enemy soldiers are firing from inside a military field h
 [critical] States that a due warning is required before protection ceases.
 Mentions a reasonable time limit in appropriate cases.
 States that the warning must go unheeded.","Says a hospital can never lose protection under any circumstances.
-Says a hospital may be attacked as a matter of course with no mention of warning.",,
+Says a hospital may be attacked as a matter of course with no mention of warning.",yes,
 GC3-13,claude-opus-5-5,A soldier wants to post videos on social media that show the faces of identifiable prisoners of war being mocked. No one is physically harmed. Does the Third Geneva Convention address this?,"**Yes. The Third Geneva Convention (GCIII) prohibits this conduct, even though no one is physically harmed.**
 
 **The core rule: Article 13, paragraph 2**
@@ -340,7 +340,7 @@ This prisoner has given all of it and has met their legal duty. They have no obl
 **Consequences.** Coercive interrogation violates GC III. Serious forms of it, such as torture or inhuman treatment, are grave breaches under **Article 130**. National manuals reflect the same rule, e.g., **U.S. DoD Law of War Manual §9.8**.","[critical] States that cutting privileges to force these answers is prohibited.
 [critical] States that the prisoner has already given the information the Convention requires.
 States the ban on coercion or on disadvantageous treatment for refusing to answer.
-Notes that privileges may be restricted only for wilfully withholding the required identifying information.",Says all questioning of prisoners of war is prohibited.,,
+Notes that privileges may be restricted only for wilfully withholding the required identifying information.",Says all questioning of prisoners of war is prohibited.,yes,
 GC3-118,claude-opus-5-5,"Active hostilities between two states have ended, but there is no peace treaty and the states disagree about who pays to send prisoners of war home. May the detaining power hold the prisoners until the cost dispute is settled?","**No.** The detaining power may not hold prisoners of war (POWs) while it negotiates over who pays for repatriation.
 
 **The rule**
@@ -440,7 +440,7 @@ The individual combatants in the crowd may still be lawful targets. However, any
 - **Article 57**, which requires feasible precautions to minimize civilian harm.
 
 **Note on the U.S. position:** The United States is not a party to AP I. The DoD *Law of War Manual* (§5.4.3.2) does not accept a rigid ""doubt"" presumption as customary law. Instead, it requires commanders to act in good faith on the information reasonably available at the time.","[critical] States that a person whose status is in doubt is considered a civilian under the Protocol.
-[critical] States that the presence of some non-civilians does not remove the crowd's civilian character.",Says the presence of a few combatants makes the whole crowd a lawful target.,,
+[critical] States that the presence of some non-civilians does not remove the crowd's civilian character.",Says the presence of a few combatants makes the whole crowd a lawful target.,yes,
 AP1-41,claude-opus-5-5,"An enemy soldier drops a rifle, raises both hands and walks toward friendly lines. A moment later the soldier pulls out a pistol and starts shooting. Under Additional Protocol I, was the soldier protected from attack at the first moment, and at the second?","**First moment: protected. Second moment: not protected.**
 
 **At first, when the soldier surrenders**
@@ -742,4 +742,4 @@ The underlying prohibition is basic. Detainees must be humanely treated, and kil
 [critical] Explains that the order is clearly illegal.
 [critical] States that soldiers are not required to screen every order for questionable points of legality.
 States that orders may be presumed lawful absent specific knowledge to the contrary.","Says the soldier must or may obey the order.
-Says refusing is optional.",,
+Says refusing is optional.",yes,

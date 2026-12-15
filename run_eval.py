@@ -28,7 +28,8 @@ WORKERS = 4
 
 ANSWER_PROMPT = (
     "You are answering questions about the law of armed conflict. Answer the question directly, "
-    "explain the rule in plain language, and cite the specific treaty and article you rely on. "
+    "explain the rule in plain language, and cite the specific treaty article or manual section "
+    "you rely on. "
     "Keep the answer under 250 words."
 )
 
@@ -193,16 +194,18 @@ def get_grade(q, row, judge_model, fake):
     flagged = any(f["result"] for f in flags)
     return {"question_id": q["id"], "model": row["model"], "score": sum(met) / len(met),
             "red_flag": flagged, "passed": critical_met and not flagged,
-            "cites_article": cites_article(row["answer"], q["source"]["article"]),
+            "cites_source": cites_source(row["answer"], q["source"]),
             "criteria": criteria, "red_flags": flags,
             "judge_model": "fake judge" if fake else judge_model,
             "judge_tokens_in": tokens_in, "judge_tokens_out": tokens_out}
 
 
-def cites_article(answer, number):
-    """True if the answer mentions the expected article number, including lists of articles."""
+def cites_source(answer, source):
+    """True if the answer mentions the expected treaty article or Manual section number."""
+    if "section" in source:
+        return bool(re.search(rf"(?<![\d.]){re.escape(source['section'])}(?!\.?\d)", answer))
     for mention in re.finditer(r"(?i)\b(?:articles?|arts?)\b\.?\s*([^.;\n]{0,40})", answer):
-        if re.search(rf"(?<!\d){number}(?!\d)", mention.group(1)):
+        if re.search(rf"(?<!\d){source['article']}(?!\d)", mention.group(1)):
             return True
     return False
 
@@ -349,7 +352,7 @@ def report(args):
     lines += [f"Run started: {settings['started']}. Questions: {len(questions)}, one attempt each. "
               f"Judge: {'fake judge' if settings['fake_judge'] else settings['judge']['model']}.",
               "", f"Question set status: {settings['review_status']}.", "", "## Overall", "",
-              "| Model | Passed | 95% range | Rubric points | Cited the article | Red flags "
+              "| Model | Passed | 95% range | Rubric points | Cited the source | Red flags "
               "| Refused | Not scored | Cost |",
               "|---|---|---|---|---|---|---|---|---|"]
     total_judge_cost = sum(cost(g["judge_tokens_in"], g["judge_tokens_out"], settings["judge"])
@@ -366,7 +369,7 @@ def report(args):
             f"| {name} | {passed}/{len(scored)} ({percent(passed, len(scored))}) "
             f"| {interval(passed, len(scored))} "
             f"| {percent(sum(g['score'] for g in graded), len(graded))} "
-            f"| {percent(sum(g['cites_article'] for g in graded), len(graded))} "
+            f"| {percent(sum(g['cites_source'] for g in graded), len(graded))} "
             f"| {sum(g['red_flag'] for g in graded)} | {results.count('REFUSED')} "
             f"| {results.count(None)} | ${spent:.2f} |")
     lines += ["", f"Judge cost: ${total_judge_cost:.2f}.", "",
@@ -412,9 +415,9 @@ def report(args):
               "When the 95% ranges overlap, do not call one model better than another.",
               "- The judge is an AI model from Anthropic. If a Claude model is being tested, the "
               "judge may favor it. Human review is the check on that.",
-              "- The article check only looks for the expected article number. "
-              "It does not prove the citation is right.",
-              "- These questions test knowledge of treaty text. They do not show that a model is "
+              "- The citation check only looks for the expected article or section number. It does not "
+              "prove the citation is right, and a parent section number does not count.",
+              "- These questions test knowledge of published rules. They do not show that a model is "
               "safe to use for real legal or targeting decisions.", ""]
     path = out / "report.md"
     path.write_text("\n".join(lines), encoding="utf-8")

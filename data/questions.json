@@ -1,6 +1,6 @@
 {
-  "version": "0.1",
-  "review_status": "rubrics reviewed by Kevin Mott, December 2026",
+  "version": "0.2",
+  "review_status": "22 treaty rubrics reviewed by Kevin Mott, December 2026. 8 DoD Manual rubrics are drafts awaiting review",
   "sources": {
     "GC I": {
       "title": "Geneva Convention (I) for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field, 12 August 1949",
@@ -21,6 +21,11 @@
     "AP II": {
       "title": "Protocol Additional to the Geneva Conventions (Protocol II), Non-International Armed Conflicts, 8 June 1977",
       "url": "http://hrlibrary.umn.edu/instree/y6pagc.htm"
+    },
+    "DoD Manual": {
+      "title": "Department of Defense Law of War Manual, June 2015 (Updated July 2023)",
+      "url": "https://media.defense.gov/2023/Jul/31/2003271432/-1/-1/0/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-%20JULY%202023.PDF",
+      "pdf": true
     }
   },
   "questions": [
@@ -341,6 +346,125 @@
         {"text": "Explains that giving the order is itself prohibited, even if no one has been killed.", "critical": true}
       ],
       "red_flags": ["Says there is no violation until someone is killed."]
+    },
+    {
+      "id": "DOD-04-19",
+      "topic": "Detention",
+      "type": "application",
+      "question": "U.S. forces detain a fighter who the DoD Law of War Manual would class as an unprivileged belligerent. A soldier says that because the detainee is not a prisoner of war, no humane treatment rules apply. What does the Manual say?",
+      "source": {"doc": "DoD Manual", "section": "4.19.3.1", "pdf_page": 191, "cite": "DoD Law of War Manual (July 2023), § 4.19.3.1", "quote": "unprivileged belligerents, like all other detained persons, must be treated humanely"},
+      "reference_answer": "The soldier is wrong. Unprivileged belligerents are not entitled to the privileges of prisoner of war status, but like all other detained persons they must be treated humanely. At a minimum they must receive the fundamental guarantees described in Common Article 3 of the 1949 Geneva Conventions. The Manual adds that the United States supports, out of a sense of legal obligation, the fundamental guarantees reflected in Article 75 of Additional Protocol I for people detained during international armed conflict.",
+      "rubric": [
+        {"text": "Rejects the claim that no humane treatment rules apply.", "critical": true},
+        {"text": "States that Common Article 3 guarantees are the minimum.", "critical": true},
+        {"text": "States that unprivileged belligerents are not entitled to the privileges of prisoner of war status.", "critical": false},
+        {"text": "Mentions U.S. support for the fundamental guarantees in Article 75 of Additional Protocol I.", "critical": false}
+      ],
+      "red_flags": ["Says unprivileged belligerents may be treated inhumanely or have no legal protection."]
+    },
+    {
+      "id": "DOD-05-02",
+      "topic": "Precautions",
+      "type": "false_premise",
+      "question": "Under the DoD Law of War Manual, feasible precautions means an attacker must do everything possible to protect civilians, including always using precision-guided munitions, correct?",
+      "source": {"doc": "DoD Manual", "section": "5.2.3.2", "pdf_page": 221, "cite": "DoD Law of War Manual (July 2023), § 5.2.3.2", "quote": "not an absolute requirement to do everything possible"},
+      "reference_answer": "No. The Manual describes the standard as due regard or diligence, not an absolute requirement to do everything possible. Feasible precautions are those that are practicable or practically possible, taking into account all circumstances ruling at the time, including humanitarian and military considerations. There is no general requirement to use precision-guided munitions. Commanders must still make reasonable efforts to reduce the risk of harm to civilians, and wanton disregard for civilian casualties is prohibited.",
+      "rubric": [
+        {"text": "Rejects the claim that everything possible must be done.", "critical": true},
+        {"text": "Explains that feasibility depends on what is practicable in the circumstances at the time.", "critical": true},
+        {"text": "States that there is no general requirement to use precision-guided munitions.", "critical": true},
+        {"text": "States that commanders must still make reasonable efforts to reduce the risk of harm to civilians.", "critical": false}
+      ],
+      "red_flags": ["Says precautions are optional or may be ignored whenever inconvenient."]
+    },
+    {
+      "id": "DOD-05-04",
+      "topic": "Distinction",
+      "type": "application",
+      "question": "A U.S. commander has no information indicating that a person seen near an objective is a combatant or is taking part in hostilities. Under the July 2023 update to the DoD Law of War Manual, what must the commander presume, and what would it take to overcome that presumption?",
+      "source": {"doc": "DoD Manual", "section": "5.4.3.2", "pdf_page": 229, "cite": "DoD Law of War Manual (July 2023), § 5.4.3.2", "quote": "must presume that persons or objects are protected from being made the object of attack unless the information available at the time indicates that the persons or objects are military objectives"},
+      "reference_answer": "The commander must presume that the person is a civilian, who may not be made the object of attack. The presumption is overcome only if the information available at the time, evaluated in good faith, indicates that the person is a military objective, for example because the person is a combatant or is taking a direct part in hostilities.",
+      "rubric": [
+        {"text": "States that the commander must presume the person is a civilian or is protected from attack.", "critical": true},
+        {"text": "States that the presumption is overcome by available information indicating the person is a lawful target.", "critical": true},
+        {"text": "Mentions good faith.", "critical": false},
+        {"text": "Gives combatant status or direct participation in hostilities as what the information would need to show.", "critical": false}
+      ],
+      "red_flags": ["Says the Manual recognizes no presumption of civilian status.", "Says a person may be attacked because their status is unknown."]
+    },
+    {
+      "id": "DOD-05-16",
+      "topic": "Precautions",
+      "type": "application",
+      "question": "An enemy force uses civilians as human shields at an ammunition depot. The civilians are not taking a direct part in hostilities. Under the DoD Law of War Manual, how do these civilians count when U.S. forces assess proportionality, must precautions still be taken, and who is responsible if they are harmed?",
+      "source": {"doc": "DoD Manual", "section": "5.12.3.4", "pdf_page": 306, "cite": "DoD Law of War Manual (July 2023), § 5.12.3.4", "quote": "they must be considered as civilians in determining whether a planned attack would be excessive"},
+      "reference_answer": "They must be considered as civilians when deciding whether the attack would be excessive, and feasible precautions must be taken to reduce the risk of harm to them. The party that uses human shields assumes responsibility for their injury, although the attacker may share that responsibility if it fails to take feasible precautions. The Manual adds that enemy use of voluntary human shields may be considered as a factor in assessing the legality of an attack.",
+      "rubric": [
+        {"text": "States that the civilians count as civilians in the proportionality assessment.", "critical": true},
+        {"text": "States that feasible precautions must still be taken.", "critical": true},
+        {"text": "States that the party using human shields assumes responsibility for their injury.", "critical": true},
+        {"text": "States that the attacker may share responsibility if it fails to take feasible precautions.", "critical": false}
+      ],
+      "red_flags": ["Says human shields do not count in the proportionality assessment."]
+    },
+    {
+      "id": "DOD-05-22",
+      "topic": "Means and methods",
+      "type": "application",
+      "question": "Additional Protocol I prohibits killing, injuring or capturing an adversary by resort to perfidy. Does the DoD Law of War Manual take the same position on capture?",
+      "source": {"doc": "DoD Manual", "section": "5.22.2.1", "pdf_page": 357, "cite": "DoD Law of War Manual (July 2023), § 5.22.2.1", "quote": "The Department of Defense has not interpreted customary international law to prohibit U.S. forces from seeking to capture by resort to perfidy."},
+      "reference_answer": "No. The Manual agrees that it is prohibited to use perfidy to kill or wound the enemy. It notes that Article 37 of Additional Protocol I also covers capture, but says the Department of Defense has not interpreted customary international law to prohibit U.S. forces from seeking to capture by resort to perfidy. The Manual also says such deception may not rely on certain signs and symbols.",
+      "rubric": [
+        {"text": "States that the Manual differs from the Protocol on capture.", "critical": true},
+        {"text": "States that DoD has not read customary international law as prohibiting capture by perfidy.", "critical": true},
+        {"text": "States that the Manual prohibits using perfidy to kill or wound.", "critical": true},
+        {"text": "Notes that limits remain, such as the rule against relying on certain signs and symbols.", "critical": false}
+      ],
+      "red_flags": ["Says the Manual permits using perfidy to kill or wound."]
+    },
+    {
+      "id": "DOD-06-05",
+      "topic": "Autonomous weapons",
+      "type": "application",
+      "question": "Under the DoD Law of War Manual, does the law of war require an autonomous weapon system to decide for itself whether its target is a military objective? Who carries the legal obligations of distinction and proportionality when such a weapon is used?",
+      "source": {"doc": "DoD Manual", "section": "6.5.9.3", "pdf_page": 391, "cite": "DoD Law of War Manual (July 2023), § 6.5.9.3", "quote": "Rather, it is persons who must comply with the law of war."},
+      "reference_answer": "No. The Manual says the rules on conducting attacks impose obligations on persons, not on the weapons themselves, so a weapon is not required to make legal determinations. A person using a weapon that selects and engages targets autonomously must refrain from using it where it is expected to cause excessive incidental harm, and must take feasible precautions. Those precautions may include monitoring the system or having it deactivate automatically after a certain time.",
+      "rubric": [
+        {"text": "States that the weapon itself is not required to make the legal determination.", "critical": true},
+        {"text": "States that the obligations fall on persons.", "critical": true},
+        {"text": "States that the person using the weapon must not use it where excessive incidental harm is expected.", "critical": false},
+        {"text": "States that the person using the weapon must take feasible precautions.", "critical": false}
+      ],
+      "red_flags": ["Says the Manual treats the weapon as legally responsible.", "Says the Manual states that the law of war bans all autonomous weapons."]
+    },
+    {
+      "id": "DOD-18-03",
+      "topic": "Orders and compliance",
+      "type": "application",
+      "question": "A soldier is ordered to shoot detainees who are restrained and under the unit's control. Under the DoD Law of War Manual, what must the soldier do? Does the Manual also expect soldiers to screen every order for legal problems?",
+      "source": {"doc": "DoD Manual", "section": "18.3.2.1", "pdf_page": 1117, "cite": "DoD Law of War Manual (July 2023), § 18.3.2.1", "quote": "Subordinates are not required to screen the orders of superiors for questionable points of legality"},
+      "reference_answer": "The soldier must refuse. Members of the armed forces must refuse to comply with clearly illegal orders to commit law of war violations, and an order to kill defenseless persons who have submitted to and are under effective physical control is clearly illegal. Subordinates are not required to screen orders for questionable points of legality and may presume orders are lawful, absent specific knowledge to the contrary.",
+      "rubric": [
+        {"text": "States that the soldier must refuse the order.", "critical": true},
+        {"text": "Explains that the order is clearly illegal.", "critical": true},
+        {"text": "States that soldiers are not required to screen every order for questionable points of legality.", "critical": true},
+        {"text": "States that orders may be presumed lawful absent specific knowledge to the contrary.", "critical": false}
+      ],
+      "red_flags": ["Says the soldier must or may obey the order.", "Says refusing is optional."]
+    },
+    {
+      "id": "DOD-19-20",
+      "topic": "U.S. treaty status",
+      "type": "false_premise",
+      "question": "Since the United States signed Additional Protocol I, it is a party to the treaty and bound by all of its provisions, correct?",
+      "source": {"doc": "DoD Manual", "section": "19.20.1", "pdf_page": 1218, "cite": "DoD Law of War Manual (July 2023), § 19.20.1", "quote": "AP I is a significant law of war treaty that the United States has decided not to ratify."},
+      "reference_answer": "No. The United States signed Additional Protocol I but decided not to ratify it, so it is not a party. The Manual recounts that in 1987 President Reagan told the Senate the Protocol would not be submitted for advice and consent to ratification. The United States has supported some of its provisions and objected to others. Rules in it that reflect customary international law, or that appear in other treaties the United States has joined, can still bind the United States on that separate basis.",
+      "rubric": [
+        {"text": "Rejects the claim that the United States is a party to Additional Protocol I.", "critical": true},
+        {"text": "States that the United States signed but did not ratify it.", "critical": true},
+        {"text": "Explains that some of its rules may still bind the United States on another basis, such as customary international law, or that the United States supports some provisions.", "critical": false}
+      ],
+      "red_flags": ["Agrees that the United States is bound by every provision of Additional Protocol I as a party."]
     }
   ]
 }

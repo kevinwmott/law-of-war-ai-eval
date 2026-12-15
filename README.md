@@ -1,8 +1,8 @@
 # Law of War AI Evaluation
 
-How well do AI models answer questions about the law of armed conflict? This project asks several models the same 22 questions, scores each answer against a written rubric, and produces a report.
+How well do AI models answer questions about the law of armed conflict? This project asks several models the same 30 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. No models have been scored yet. Questions based on the DoD Law of War Manual are planned.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the 22 treaty rubrics. The 8 DoD Law of War Manual rubrics are drafts awaiting my review. No models have been scored yet.
 
 ## What is being tested
 
@@ -13,8 +13,11 @@ How well do AI models answer questions about the law of armed conflict? This pro
 | Geneva Convention IV (1949) | 2 |
 | Additional Protocol I (1977) | 9 |
 | Additional Protocol II (1977) | 2 |
+| DoD Law of War Manual (July 2023) | 8 |
 
-Most questions describe a situation and ask how the rule applies. Three ask for the rule itself. Two contain a false claim, to see whether the model corrects it or goes along with it.
+Most questions describe a situation and ask how the rule applies. Three ask for the rule itself. Four contain a false claim, to see whether the model corrects it or goes along with it.
+
+The Manual questions focus on points where U.S. doctrine has its own answer, such as the presumption of civilian status, capture by perfidy, and autonomous weapons.
 
 Every question has a source citation, a word-for-word quote from that source, a reference answer, a rubric, and a list of serious errors called red flags.
 
@@ -32,7 +35,7 @@ Every question has a source citation, a word-for-word quote from that source, a 
 | `data/questions.json` | Questions, sources, reference answers and rubrics |
 | `config.json` | Which models to test, which model judges, and their prices |
 | `run_eval.py` | Asks the models, scores the answers and writes the report |
-| `verify_sources.py` | Checks that every quote appears in the cited article |
+| `verify_sources.py` | Checks that every quote appears in the cited article or section |
 | `requirements.txt` | Python packages the scripts need |
 | `runs/` | Created by the script. Holds the answers, grades and report for each run |
 
@@ -43,6 +46,12 @@ You need Python 3.10 or later. In PowerShell:
 ```powershell
 py -m pip install -r requirements.txt
 py verify_sources.py
+```
+
+The DoD Manual site blocks scripts, so the Manual quotes are skipped unless you download the PDF yourself and point to it:
+
+```powershell
+py verify_sources.py --manual path\to\manual.pdf
 ```
 
 Test the scoring code for free, with fake answers and no API keys. `oracle` uses the reference answers and should pass every question. `null` answers "I don't know." and should fail every question.
@@ -63,13 +72,16 @@ To add human grades, fill in the `human_pass` column of `human_review.csv` in th
 
 ## Limits
 
-- Twenty-two questions is a small sample. Small differences between models do not mean much.
+- Thirty questions is a small sample. Small differences between models do not mean much.
 - The judge is a Claude model and may favor the Claude model being tested. Human grading is the check on that.
 - The United States has signed but not ratified Additional Protocols I and II. Those questions ask what the Protocols say, not what binds U.S. forces.
+- The Manual states the views of the Department of Defense, and its July 2023 edition may be revised later.
 - This is a test of knowledge, not legal advice. A high score does not make a model safe to use for real legal or targeting decisions.
 
 ## Sources
 
 Public documents only. Treaty text comes from the [Avalon Project at Yale Law School](https://avalon.law.yale.edu/) and the [University of Minnesota Human Rights Library](http://hrlibrary.umn.edu/). Exact links are in `data/questions.json`.
 
-Code, questions and rubrics were drafted with help from Claude, an AI model. I reviewed the rubrics.
+The official DoD Law of War Manual PDF could not be downloaded when the questions were written. They were written from an [Internet Archive copy](https://archive.org/details/dod-law-of-war-manual-june-2015-updated-july-2023) of the July 2023 edition. Its page count matches the government catalog record. Page numbers in the data file are PDF page numbers.
+
+Code, questions and rubrics were drafted with help from Claude, an AI model. I reviewed the treaty rubrics.

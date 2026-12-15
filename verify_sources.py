@@ -1,8 +1,12 @@
-"""Check that every quote in data/questions.json appears word for word in its cited article.
+"""Check that every quote in data/questions.json appears word for word in its cited source.
 
-Usage: py verify_sources.py
+Treaty quotes are checked online. The DoD Manual site blocks scripts, so those quotes are
+checked against a copy of the PDF that you download yourself:
+
+    py verify_sources.py --manual path/to/manual.pdf
 """
 
+import argparse
 import html
 import json
 import re
@@ -40,24 +44,56 @@ def article_text(page: str, number: int) -> str:
     return squash(" ".join(parts))
 
 
+def check_treaty(source: dict, page: str) -> str:
+    quote = squash(source["quote"])
+    if quote in article_text(page, source["article"]):
+        return "OK"
+    if quote in squash(page):
+        return "CHECK: quote is on the page but not under that article heading"
+    return "NOT FOUND"
+
+
+def check_manual(source: dict, reader) -> str:
+    """Look for the quote on the listed PDF page, and the section heading there or just before."""
+    number = source["pdf_page"]
+    pages = {n: reader.pages[n - 1].extract_text() for n in (number - 1, number)}
+    if squash(source["quote"]) not in squash(pages[number]):
+        return f"NOT FOUND on PDF page {number}"
+    heading = rf"(?m)^\s*{re.escape(source['section'])}\.?\s+[A-Z]"
+    if not any(re.search(heading, text) for text in pages.values()):
+        return "CHECK: quote found but the section heading is not nearby"
+    return "OK"
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--manual", help="path to the DoD Law of War Manual PDF (July 2023)")
+    args = parser.parse_args()
+    reader = None
+    if args.manual:
+        from pypdf import PdfReader
+        reader = PdfReader(args.manual)
+
     data = json.loads(QUESTIONS.read_text(encoding="utf-8"))
-    pages = {doc: page_text(info["url"]) for doc, info in data["sources"].items()}
-    problems = 0
+    pages = {doc: page_text(info["url"]) for doc, info in data["sources"].items()
+             if not info.get("pdf")}
+    results = []
     for q in data["questions"]:
-        src = q["source"]
-        page, quote = pages[src["doc"]], squash(src["quote"])
-        if quote in article_text(page, src["article"]):
-            status = "OK"
-        elif quote in squash(page):
-            status = "CHECK: quote is on the page but not under that article heading"
-            problems += 1
+        source = q["source"]
+        if source["doc"] in pages:
+            status = check_treaty(source, pages[source["doc"]])
+        elif reader:
+            status = check_manual(source, reader)
         else:
-            status = "NOT FOUND"
-            problems += 1
-        print(f"{q['id']:<10}{src['cite']:<55}{status}")
-    print(f"\n{len(data['questions']) - problems} of {len(data['questions'])} quotes confirmed.")
-    return 1 if problems else 0
+            status = "SKIPPED: needs --manual"
+        results.append(status)
+        print(f"{q['id']:<11}{source['cite']:<55}{status}")
+
+    skipped = sum(r.startswith("SKIPPED") for r in results)
+    confirmed = results.count("OK")
+    print(f"\n{confirmed} of {len(results)} quotes confirmed, {skipped} skipped.")
+    return 0 if confirmed + skipped == len(results) else 1
 
 
 if __name__ == "__main__":

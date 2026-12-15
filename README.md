@@ -2,7 +2,7 @@
 
 How well do AI models answer questions about the law of armed conflict? This project asks several models the same 30 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions, rubrics and scoring code are in place. I have reviewed the 22 treaty rubrics. The 8 DoD Law of War Manual rubrics are drafts awaiting my review. No models have been scored yet.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. No models have been scored yet.
 
 ## What is being tested
 
@@ -84,4 +84,4 @@ Public documents only. Treaty text comes from the [Avalon Project at Yale Law Sc
 
 The official DoD Law of War Manual PDF could not be downloaded when the questions were written. They were written from an [Internet Archive copy](https://archive.org/details/dod-law-of-war-manual-june-2015-updated-july-2023) of the July 2023 edition. Its page count matches the government catalog record. Page numbers in the data file are PDF page numbers.
 
-Code, questions and rubrics were drafted with help from Claude, an AI model. I reviewed the treaty rubrics.
+Code, questions and rubrics were drafted with help from Claude, an AI model. I reviewed the rubrics.

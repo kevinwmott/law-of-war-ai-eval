@@ -1,0 +1,10 @@
+# API keys must never be committed
+.env
+
+# Test runs with fake answers, and error logs
+runs/fake-*/
+errors.jsonl
+
+# Python
+.venv/
+__pycache__/

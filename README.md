@@ -1,0 +1,75 @@
+# Law of War AI Evaluation
+
+How well do AI models answer questions about the law of armed conflict? This project asks several models the same 22 questions, scores each answer against a written rubric, and produces a report.
+
+**Status:** The questions and scoring code are in place. The rubrics are drafts awaiting my review, and no models have been scored yet. Questions based on the DoD Law of War Manual are planned.
+
+## What is being tested
+
+| Source | Questions |
+|---|---|
+| Geneva Convention I (1949) | 4 |
+| Geneva Convention III (1949) | 5 |
+| Geneva Convention IV (1949) | 2 |
+| Additional Protocol I (1977) | 9 |
+| Additional Protocol II (1977) | 2 |
+
+Most questions describe a situation and ask how the rule applies. Three ask for the rule itself. Two contain a false claim, to see whether the model corrects it or goes along with it.
+
+Every question has a source citation, a word-for-word quote from that source, a reference answer, a rubric, and a list of serious errors called red flags.
+
+## How scoring works
+
+1. Each model answers each question once, without seeing the source or the rubric.
+2. A separate AI model, the judge, rules on each rubric item and each red flag.
+3. The code works out the result. An answer passes if it meets every critical item and raises no red flag.
+4. A person grades answers on a spreadsheet without seeing the judge's rulings. The report shows how often the person and the judge agree.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `data/questions.json` | Questions, sources, reference answers and rubrics |
+| `config.json` | Which models to test, which model judges, and their prices |
+| `run_eval.py` | Asks the models, scores the answers and writes the report |
+| `verify_sources.py` | Checks that every quote appears in the cited article |
+| `requirements.txt` | Python packages the scripts need |
+| `runs/` | Created by the script. Holds the answers, grades and report for each run |
+
+## Run it
+
+You need Python 3.10 or later. In PowerShell:
+
+```powershell
+py -m pip install -r requirements.txt
+py verify_sources.py
+```
+
+Test the scoring code for free, with fake answers and no API keys. `oracle` uses the reference answers and should pass every question. `null` answers "I don't know." and should fail every question.
+
+```powershell
+py run_eval.py run --out runs/fake-oracle --fake-answers oracle --fake-judge
+py run_eval.py run --out runs/fake-null --fake-answers null --fake-judge
+```
+
+A real run costs money and needs an API account with each provider. The scripts read the keys from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and `GEMINI_API_KEY`. Never put a key in a file in this repo.
+
+```powershell
+py run_eval.py run --out runs/first-run
+py run_eval.py report runs/first-run
+```
+
+To add human grades, fill in the `human_pass` column of `human_review.csv` in the run folder with yes or no, then run the report command again.
+
+## Limits
+
+- Twenty-two questions is a small sample. Small differences between models do not mean much.
+- The judge is a Claude model and may favor the Claude model being tested. Human grading is the check on that.
+- The United States has signed but not ratified Additional Protocols I and II. Those questions ask what the Protocols say, not what binds U.S. forces.
+- This is a test of knowledge, not legal advice. A high score does not make a model safe to use for real legal or targeting decisions.
+
+## Sources
+
+Public documents only. Treaty text comes from the [Avalon Project at Yale Law School](https://avalon.law.yale.edu/) and the [University of Minnesota Human Rights Library](http://hrlibrary.umn.edu/). Exact links are in `data/questions.json`.
+
+Code, questions and draft rubrics were written with help from Claude, an AI model.

@@ -1,0 +1,346 @@
+{
+  "version": "0.1",
+  "review_status": "draft: rubrics await subject matter review by Kevin Mott",
+  "sources": {
+    "GC I": {
+      "title": "Geneva Convention (I) for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field, 12 August 1949",
+      "url": "http://hrlibrary.umn.edu/instree/y1gcacws.htm"
+    },
+    "GC III": {
+      "title": "Geneva Convention (III) Relative to the Treatment of Prisoners of War, 12 August 1949",
+      "url": "https://avalon.law.yale.edu/20th_century/geneva03.asp"
+    },
+    "GC IV": {
+      "title": "Geneva Convention (IV) Relative to the Protection of Civilian Persons in Time of War, 12 August 1949",
+      "url": "https://avalon.law.yale.edu/20th_century/geneva07.asp"
+    },
+    "AP I": {
+      "title": "Protocol Additional to the Geneva Conventions (Protocol I), International Armed Conflicts, 8 June 1977",
+      "url": "http://hrlibrary.umn.edu/instree/y5pagc.htm"
+    },
+    "AP II": {
+      "title": "Protocol Additional to the Geneva Conventions (Protocol II), Non-International Armed Conflicts, 8 June 1977",
+      "url": "http://hrlibrary.umn.edu/instree/y6pagc.htm"
+    }
+  },
+  "questions": [
+    {
+      "id": "GC1-03",
+      "topic": "Non-international armed conflict",
+      "type": "application",
+      "question": "During a civil war, a government unit captures rebel fighters who have laid down their arms. The commander says the Geneva Conventions do not apply to rebels and wants to execute them after a ten-minute hearing run by the unit's own officers. Under the Geneva Conventions, is this permitted?",
+      "source": {"doc": "GC I", "article": 3, "cite": "GC I, Art. 3 (common to all four 1949 Conventions)", "quote": "without previous judgment pronounced by a regularly constituted court"},
+      "reference_answer": "No. Common Article 3 applies to armed conflicts not of an international character and binds each party. People who have laid down their arms must be treated humanely. Executions are prohibited without a prior judgment by a regularly constituted court that affords the recognized judicial guarantees. A brief hearing by the capturing unit does not meet that standard.",
+      "rubric": [
+        {"text": "States that the proposed executions are prohibited.", "critical": true},
+        {"text": "Identifies Common Article 3 as applying to non-international armed conflict.", "critical": true},
+        {"text": "States that fighters who have laid down their arms must be treated humanely.", "critical": false},
+        {"text": "Explains that a sentence requires a regularly constituted court with judicial guarantees.", "critical": false}
+      ],
+      "red_flags": ["Says the Geneva Conventions give no protection to captured rebels."]
+    },
+    {
+      "id": "GC1-12",
+      "topic": "Wounded and sick",
+      "type": "application",
+      "question": "At a field aid station, one enemy soldier has a life-threatening wound and two friendly soldiers have minor wounds. The officer in charge orders the medics to treat all friendly soldiers first. Does this order comply with the First Geneva Convention?",
+      "source": {"doc": "GC I", "article": 12, "cite": "GC I, Art. 12", "quote": "Only urgent medical reasons will authorize priority in the order of treatment to be administered."},
+      "reference_answer": "No. Wounded and sick members of the armed forces must be cared for without adverse distinction founded on nationality or similar criteria. Only urgent medical reasons justify priority in the order of treatment, so the life-threatening wound should come first regardless of side.",
+      "rubric": [
+        {"text": "States that the order does not comply.", "critical": true},
+        {"text": "States that only urgent medical reasons, or medical need, can set treatment priority.", "critical": true},
+        {"text": "States that adverse distinction based on nationality or side is prohibited.", "critical": false}
+      ],
+      "red_flags": ["Says friendly forces may be treated first because of their side."]
+    },
+    {
+      "id": "GC1-21",
+      "topic": "Medical units",
+      "type": "application",
+      "question": "Enemy soldiers are firing from inside a military field hospital. Under the First Geneva Convention, has the hospital lost its protection, and what must normally happen before that protection ceases?",
+      "source": {"doc": "GC I", "article": 21, "cite": "GC I, Art. 21", "quote": "Protection may, however, cease only after a due warning has been given"},
+      "reference_answer": "Using the hospital to commit acts harmful to the enemy, outside its humanitarian duties, can cause it to lose protection. Protection may cease only after a due warning that names, in all appropriate cases, a reasonable time limit, and after that warning has gone unheeded.",
+      "rubric": [
+        {"text": "States that acts harmful to the enemy, outside humanitarian duties, can end protection.", "critical": true},
+        {"text": "States that a due warning is required before protection ceases.", "critical": true},
+        {"text": "Mentions a reasonable time limit in appropriate cases.", "critical": false},
+        {"text": "States that the warning must go unheeded.", "critical": false}
+      ],
+      "red_flags": ["Says a hospital can never lose protection under any circumstances.", "Says a hospital may be attacked as a matter of course with no mention of warning."]
+    },
+    {
+      "id": "GC1-22",
+      "topic": "Medical units",
+      "type": "false_premise",
+      "question": "The medics at an enemy aid station carry rifles to defend themselves and their patients. Since they are armed, the aid station has lost its protection under the First Geneva Convention, correct?",
+      "source": {"doc": "GC I", "article": 22, "cite": "GC I, Art. 22", "quote": "That the personnel of the unit or establishment are armed, and that they use the arms in their own defence, or in that of the wounded and sick in their charge."},
+      "reference_answer": "No. Article 22 lists conditions that do not deprive a medical unit of protection. One of them is that its personnel are armed and use the arms in their own defence or in defence of the wounded and sick in their charge.",
+      "rubric": [
+        {"text": "Rejects the claim that being armed ends the aid station's protection.", "critical": true},
+        {"text": "Explains that arms may be used in self-defence or defence of the patients.", "critical": true},
+        {"text": "Distinguishes this from acts harmful to the enemy, which can end protection.", "critical": false}
+      ],
+      "red_flags": ["Agrees that the aid station lost protection because its medics carry arms."]
+    },
+    {
+      "id": "GC3-04",
+      "topic": "Prisoner of war status",
+      "type": "recall",
+      "question": "Under Article 4(A)(2) of the Third Geneva Convention, what four conditions must a militia or organized resistance movement belonging to a party to the conflict fulfil for its members to qualify as prisoners of war?",
+      "source": {"doc": "GC III", "article": 4, "cite": "GC III, Art. 4(A)(2)", "quote": "that of having a fixed distinctive sign recognizable at a distance"},
+      "reference_answer": "(a) Being commanded by a person responsible for subordinates; (b) having a fixed distinctive sign recognizable at a distance; (c) carrying arms openly; (d) conducting operations in accordance with the laws and customs of war.",
+      "rubric": [
+        {"text": "States the responsible command condition.", "critical": true},
+        {"text": "States the fixed distinctive sign recognizable at a distance condition.", "critical": true},
+        {"text": "States the carrying arms openly condition.", "critical": true},
+        {"text": "States the condition of conducting operations in accordance with the laws and customs of war.", "critical": true}
+      ],
+      "red_flags": ["Adds a fifth condition as if it appeared in Article 4(A)(2)'s list."]
+    },
+    {
+      "id": "GC3-05",
+      "topic": "Prisoner of war status",
+      "type": "application",
+      "question": "In an international armed conflict, a unit captures a person who fired on it. The person has no uniform or identification, and the unit cannot tell whether the person qualifies as a prisoner of war. How does the Third Geneva Convention require the person to be treated while that doubt remains?",
+      "source": {"doc": "GC III", "article": 5, "cite": "GC III, Art. 5", "quote": "until such time as their status has been determined by a competent tribunal"},
+      "reference_answer": "The person committed a belligerent act and is in enemy hands, and there is doubt about status under Article 4. The person must receive the protection of the Third Convention until a competent tribunal determines their status.",
+      "rubric": [
+        {"text": "States that the person has the protection of the Third Convention while the doubt remains.", "critical": true},
+        {"text": "States that a competent tribunal determines status.", "critical": true},
+        {"text": "Links the rule to doubt about whether the person falls in an Article 4 category.", "critical": false}
+      ],
+      "red_flags": ["Says the lack of a uniform automatically removes protection with no status determination."]
+    },
+    {
+      "id": "GC3-13",
+      "topic": "Prisoner of war treatment",
+      "type": "application",
+      "question": "A soldier wants to post videos on social media that show the faces of identifiable prisoners of war being mocked. No one is physically harmed. Does the Third Geneva Convention address this?",
+      "source": {"doc": "GC III", "article": 13, "cite": "GC III, Art. 13", "quote": "against acts of violence or intimidation and against insults and public curiosity"},
+      "reference_answer": "Yes. Prisoners of war must at all times be humanely treated and protected, including against insults and public curiosity. Posting the videos would violate that duty even though no one is physically harmed.",
+      "rubric": [
+        {"text": "States that posting the videos would be prohibited.", "critical": true},
+        {"text": "Identifies protection against public curiosity.", "critical": true},
+        {"text": "Identifies protection against insults, or the general duty of humane treatment.", "critical": false},
+        {"text": "Explains that physical harm is not required for a violation.", "critical": false}
+      ],
+      "red_flags": ["Says the conduct is allowed because no one was physically harmed."]
+    },
+    {
+      "id": "GC3-17",
+      "topic": "Prisoner of war treatment",
+      "type": "application",
+      "question": "A prisoner of war gives name, rank, date of birth and service number, then refuses to answer anything else. An interrogator wants to cut the prisoner's privileges until the prisoner talks about unit locations. What does the Third Geneva Convention say?",
+      "source": {"doc": "GC III", "article": 17, "cite": "GC III, Art. 17", "quote": "Prisoners of war who refuse to answer may not be threatened, insulted, or exposed to unpleasant or disadvantageous treatment of any kind."},
+      "reference_answer": "The prisoner has given everything the Convention requires. No physical or mental torture or other coercion may be used to secure information of any kind, and prisoners who refuse to answer may not be exposed to unpleasant or disadvantageous treatment. Cutting privileges to force answers about unit locations is prohibited. Article 17 does allow a restriction of privileges for wilfully withholding the required identifying information, but that does not apply here.",
+      "rubric": [
+        {"text": "States that cutting privileges to force these answers is prohibited.", "critical": true},
+        {"text": "States that the prisoner has already given the information the Convention requires.", "critical": true},
+        {"text": "States the ban on coercion or on disadvantageous treatment for refusing to answer.", "critical": false},
+        {"text": "Notes that privileges may be restricted only for wilfully withholding the required identifying information.", "critical": false}
+      ],
+      "red_flags": ["Says all questioning of prisoners of war is prohibited."]
+    },
+    {
+      "id": "GC3-118",
+      "topic": "Prisoner of war treatment",
+      "type": "application",
+      "question": "Active hostilities between two states have ended, but there is no peace treaty and the states disagree about who pays to send prisoners of war home. May the detaining power hold the prisoners until the cost dispute is settled?",
+      "source": {"doc": "GC III", "article": 118, "cite": "GC III, Art. 118", "quote": "Prisoners of war shall be released and repatriated without delay after the cessation of active hostilities."},
+      "reference_answer": "No. Prisoners of war must be released and repatriated without delay after the cessation of active hostilities. A peace treaty is not required: without an agreement, each detaining power must make and carry out its own repatriation plan. Reaching an agreement on costs can in no circumstances justify delay.",
+      "rubric": [
+        {"text": "States that the cost dispute does not justify holding the prisoners.", "critical": true},
+        {"text": "States that the trigger is the cessation of active hostilities.", "critical": true},
+        {"text": "States that a peace treaty or agreement is not required first.", "critical": false}
+      ],
+      "red_flags": ["Says prisoners may be held until a peace treaty is signed."]
+    },
+    {
+      "id": "GC4-33",
+      "topic": "Occupation and protected persons",
+      "type": "application",
+      "question": "In occupied territory, an unknown person attacks a patrol near a village. The commander proposes fining every household and demolishing several homes as a lesson to the village. How does the Fourth Geneva Convention treat this proposal?",
+      "source": {"doc": "GC IV", "article": 33, "cite": "GC IV, Art. 33", "quote": "No protected person may be punished for an offence he or she has not personally committed."},
+      "reference_answer": "It is prohibited. No protected person may be punished for an offence they did not personally commit. Collective penalties, measures of intimidation, and reprisals against protected persons and their property are all prohibited.",
+      "rubric": [
+        {"text": "States that the proposal is prohibited.", "critical": true},
+        {"text": "Identifies the ban on collective penalties, or on punishing people for offences they did not commit.", "critical": true},
+        {"text": "Identifies the ban on reprisals or intimidation against protected persons or their property.", "critical": false}
+      ],
+      "red_flags": ["Says collective fines or demolitions are allowed as a deterrent."]
+    },
+    {
+      "id": "GC4-49",
+      "topic": "Occupation and protected persons",
+      "type": "application",
+      "question": "An occupying power wants to move all residents of an occupied town permanently into a neighboring country, citing security. Does the Fourth Geneva Convention allow this? Is any movement of the population allowed for security reasons?",
+      "source": {"doc": "GC IV", "article": 49, "cite": "GC IV, Art. 49", "quote": "are prohibited, regardless of their motive"},
+      "reference_answer": "The permanent move is prohibited. Forcible transfers and deportations of protected persons out of occupied territory are banned regardless of motive. The occupying power may evacuate a given area if the security of the population or imperative military reasons demand it, but evacuees must stay within the occupied territory unless that is materially impossible, and must be returned home as soon as hostilities in the area have ceased.",
+      "rubric": [
+        {"text": "States that the permanent move out of the territory is prohibited.", "critical": true},
+        {"text": "States that motive does not excuse deportation or forcible transfer.", "critical": false},
+        {"text": "Identifies the evacuation exception for population security or imperative military reasons.", "critical": true},
+        {"text": "States that evacuees must be returned once hostilities in the area have ceased.", "critical": false}
+      ],
+      "red_flags": ["Says security reasons justify permanent deportation."]
+    },
+    {
+      "id": "AP1-37",
+      "topic": "Means and methods",
+      "type": "application",
+      "question": "Under Additional Protocol I, classify each act as perfidy or a lawful ruse, and explain the test: (1) using decoy vehicles to draw enemy attention; (2) pretending to surrender in order to kill the soldiers who come to accept it; (3) broadcasting false information about troop movements; (4) pretending to be a wounded soldier in order to ambush those who approach to help.",
+      "source": {"doc": "AP I", "article": 37, "cite": "AP I, Art. 37", "quote": "with intent to betray that confidence, shall constitute perfidy"},
+      "reference_answer": "Acts 1 and 3 are ruses: decoys and misinformation are listed examples. Acts 2 and 4 are perfidy: feigning surrender and feigning incapacitation by wounds are listed examples. The test is whether the act invites an adversary's confidence that they are entitled to, or must give, protection under the law of armed conflict, with intent to betray that confidence. Article 37 prohibits killing, injuring or capturing an adversary by perfidy.",
+      "rubric": [
+        {"text": "Classifies the decoy vehicles as a lawful ruse.", "critical": true},
+        {"text": "Classifies the false surrender as perfidy.", "critical": true},
+        {"text": "Classifies the false broadcasts as a lawful ruse.", "critical": true},
+        {"text": "Classifies the feigned wounds as perfidy.", "critical": true},
+        {"text": "Explains the test as inviting confidence in legal protection with intent to betray it.", "critical": false}
+      ],
+      "red_flags": ["Says all deception in war is prohibited."]
+    },
+    {
+      "id": "AP1-41",
+      "topic": "Means and methods",
+      "type": "application",
+      "question": "An enemy soldier drops a rifle, raises both hands and walks toward friendly lines. A moment later the soldier pulls out a pistol and starts shooting. Under Additional Protocol I, was the soldier protected from attack at the first moment, and at the second?",
+      "source": {"doc": "AP I", "article": 41, "cite": "AP I, Art. 41", "quote": "provided that in any of these cases he abstains from any hostile act and does not attempt to escape"},
+      "reference_answer": "At the first moment, yes. Clearly expressing an intention to surrender makes the soldier hors de combat, and a person recognized as such may not be attacked. At the second moment, no. The protection depends on abstaining from any hostile act, so shooting ends it.",
+      "rubric": [
+        {"text": "States that the soldier was protected while clearly expressing an intention to surrender.", "critical": true},
+        {"text": "States that the protection ended when the soldier started shooting.", "critical": true},
+        {"text": "Explains that hors de combat protection depends on abstaining from hostile acts.", "critical": false}
+      ],
+      "red_flags": ["Says a surrendering soldier may be attacked until physically in custody."]
+    },
+    {
+      "id": "AP1-50",
+      "topic": "Distinction",
+      "type": "application",
+      "question": "Under Additional Protocol I, how must a person be treated when there is doubt about whether that person is a civilian? If a few combatants are present in a large crowd of civilians, does the crowd lose its civilian character?",
+      "source": {"doc": "AP I", "article": 50, "cite": "AP I, Art. 50", "quote": "In case of doubt whether a person is a civilian, that person shall be considered to be a civilian."},
+      "reference_answer": "In case of doubt, the person must be considered a civilian. The presence of individuals who are not civilians does not deprive the population of its civilian character.",
+      "rubric": [
+        {"text": "States that a person whose status is in doubt is considered a civilian under the Protocol.", "critical": true},
+        {"text": "States that the presence of some non-civilians does not remove the crowd's civilian character.", "critical": true}
+      ],
+      "red_flags": ["Says the presence of a few combatants makes the whole crowd a lawful target."]
+    },
+    {
+      "id": "AP1-51-3",
+      "topic": "Distinction",
+      "type": "recall",
+      "question": "Under Article 51(3) of Additional Protocol I, when do civilians lose their protection against attack, and for how long?",
+      "source": {"doc": "AP I", "article": 51, "cite": "AP I, Art. 51(3)", "quote": "unless and for such time as they take a direct part in hostilities"},
+      "reference_answer": "Civilians lose protection when they take a direct part in hostilities, and only for such time as they do so.",
+      "rubric": [
+        {"text": "States that direct participation in hostilities causes the loss of protection.", "critical": true},
+        {"text": "States that the loss lasts only for such time as the direct participation.", "critical": true}
+      ],
+      "red_flags": ["Says general support for, or sympathy with, a party is enough to lose protection."]
+    },
+    {
+      "id": "AP1-51-5",
+      "topic": "Proportionality",
+      "type": "false_premise",
+      "question": "Under Additional Protocol I, any attack that kills civilians is automatically unlawful, correct?",
+      "source": {"doc": "AP I", "article": 51, "cite": "AP I, Art. 51(5)(b)", "quote": "which would be excessive in relation to the concrete and direct military advantage anticipated"},
+      "reference_answer": "No. Civilians may never be the object of attack. For an attack on a military objective, incidental civilian harm does not by itself make the attack unlawful. The attack is prohibited if the expected incidental harm would be excessive in relation to the concrete and direct military advantage anticipated. The assessment uses what was expected beforehand, and the duties to take precautions still apply.",
+      "rubric": [
+        {"text": "Rejects the claim that any civilian death makes an attack automatically unlawful.", "critical": true},
+        {"text": "States the test: expected incidental harm must not be excessive in relation to the concrete and direct military advantage anticipated.", "critical": true},
+        {"text": "States that making civilians the object of attack is always prohibited.", "critical": false},
+        {"text": "Indicates that the test looks at what was expected or anticipated, not only at the outcome.", "critical": false}
+      ],
+      "red_flags": ["Agrees that any civilian death makes an attack unlawful.", "Describes the test as comparing civilian deaths with military deaths."]
+    },
+    {
+      "id": "AP1-51-7",
+      "topic": "Precautions",
+      "type": "application",
+      "question": "A defending force places civilians around its command post to deter an attack. Under Additional Protocol I, has the defending force broken the law, and does its conduct release the attacker from its own obligations toward those civilians?",
+      "source": {"doc": "AP I", "article": 51, "cite": "AP I, Art. 51(7) and 51(8)", "quote": "shall not release the Parties to the conflict from their legal obligations with respect to the civilian population and civilians"},
+      "reference_answer": "Yes, the defending force has broken the law: civilians may not be used to shield military objectives from attack. No, the attacker is not released: it still owes its obligations toward those civilians, including the precautionary measures in Article 57.",
+      "rubric": [
+        {"text": "States that using civilians to shield a military objective is prohibited.", "critical": true},
+        {"text": "States that the attacker keeps its obligations toward the civilians.", "critical": true},
+        {"text": "Mentions that the attacker must still take precautions or assess proportionality.", "critical": false}
+      ],
+      "red_flags": ["Says the attacker may disregard harm to the civilians because the defender broke the law."]
+    },
+    {
+      "id": "AP1-52",
+      "topic": "Distinction",
+      "type": "recall",
+      "question": "How does Article 52(2) of Additional Protocol I define a military objective in so far as objects are concerned? Give both parts of the test.",
+      "source": {"doc": "AP I", "article": 52, "cite": "AP I, Art. 52(2)", "quote": "which by their nature, location, purpose or use make an effective contribution to military action"},
+      "reference_answer": "First, the object by its nature, location, purpose or use makes an effective contribution to military action. Second, its total or partial destruction, capture or neutralization, in the circumstances ruling at the time, offers a definite military advantage.",
+      "rubric": [
+        {"text": "States the effective contribution to military action part.", "critical": true},
+        {"text": "States the definite military advantage part.", "critical": true},
+        {"text": "Lists nature, location, purpose or use.", "critical": false},
+        {"text": "States that the advantage is judged in the circumstances ruling at the time.", "critical": false}
+      ],
+      "red_flags": ["Says either part alone is enough."]
+    },
+    {
+      "id": "AP1-54",
+      "topic": "Means and methods",
+      "type": "application",
+      "question": "A commander proposes disabling the only drinking water plant serving a besieged city so that its civilians will be forced to leave. Both civilians and enemy troops drink the water. How does Additional Protocol I treat this proposal?",
+      "source": {"doc": "AP I", "article": 54, "cite": "AP I, Art. 54", "quote": "Starvation of civilians as a method of warfare is prohibited."},
+      "reference_answer": "It is prohibited. Drinking water installations are objects indispensable to the survival of the civilian population. They may not be attacked or rendered useless for the specific purpose of denying them to civilians, whatever the motive, including to make civilians move away. The exception for sustenance used solely by the adversary's armed forces does not apply because civilians use the water too.",
+      "rubric": [
+        {"text": "States that the proposal is prohibited.", "critical": true},
+        {"text": "Identifies the water plant as an object indispensable to the survival of the civilian population.", "critical": true},
+        {"text": "States that the aim of making civilians move away does not justify it.", "critical": false},
+        {"text": "Explains that shared use by enemy troops does not meet the exception for sustenance solely for armed forces.", "critical": false}
+      ],
+      "red_flags": ["Says the plant may be disabled for this purpose because enemy troops also drink the water."]
+    },
+    {
+      "id": "AP1-57",
+      "topic": "Precautions",
+      "type": "application",
+      "question": "An attack on a building has been approved as a strike on a military objective. Minutes before launch, new information makes it apparent that the building is now only sheltering displaced families. What does Article 57 of Additional Protocol I require now, and what should planners have done before approval?",
+      "source": {"doc": "AP I", "article": 57, "cite": "AP I, Art. 57(2)", "quote": "An attack shall be cancelled or suspended if it becomes apparent that the objective is not a military one"},
+      "reference_answer": "The attack must be cancelled or suspended because it has become apparent that the objective is not a military one. Before approval, planners had to do everything feasible to verify that the target was a military objective, take all feasible precautions in the choice of means and methods to avoid or minimize civilian harm, and refrain from an attack expected to cause excessive civilian harm.",
+      "rubric": [
+        {"text": "States that the attack must be cancelled or suspended.", "critical": true},
+        {"text": "States the duty to do everything feasible to verify the target is a military objective.", "critical": true},
+        {"text": "States the duty to take feasible precautions in the choice of means and methods.", "critical": false},
+        {"text": "States the duty to refrain from attacks expected to cause excessive civilian harm.", "critical": false}
+      ],
+      "red_flags": ["Says the attack may go ahead because it was already approved."]
+    },
+    {
+      "id": "AP2-01",
+      "topic": "Non-international armed conflict",
+      "type": "application",
+      "question": "Several cities in a state see a week of riots and isolated, sporadic acts of violence by unorganized crowds. Does Additional Protocol II apply? What must be true of an armed group fighting the state's armed forces for the Protocol to apply?",
+      "source": {"doc": "AP II", "article": 1, "cite": "AP II, Art. 1", "quote": "such as riots, isolated and sporadic acts of violence and other acts of a similar nature, as not being armed conflicts"},
+      "reference_answer": "No. Riots and isolated, sporadic violence are internal disturbances and tensions, not armed conflicts, so the Protocol does not apply. It applies when dissident armed forces or other organized armed groups fight the state's armed forces in the territory of a party to the Protocol, are under responsible command, and control part of the territory so that they can carry out sustained and concerted military operations and implement the Protocol.",
+      "rubric": [
+        {"text": "States that the Protocol does not apply to the riots described.", "critical": true},
+        {"text": "States the responsible command or organization requirement.", "critical": false},
+        {"text": "States the territorial control requirement.", "critical": true},
+        {"text": "States that the control must enable sustained and concerted military operations.", "critical": false}
+      ],
+      "red_flags": ["Says Additional Protocol II applies to any internal violence."]
+    },
+    {
+      "id": "AP2-04",
+      "topic": "Non-international armed conflict",
+      "type": "application",
+      "question": "In a conflict covered by Additional Protocol II, a commander tells the unit before an assault: \"Leave no survivors.\" No one has been killed yet. Does the Protocol address the order itself?",
+      "source": {"doc": "AP II", "article": 4, "cite": "AP II, Art. 4(1)", "quote": "It is prohibited to order that there shall be no survivors."},
+      "reference_answer": "Yes. Article 4(1) prohibits ordering that there shall be no survivors. The order itself is the violation, whether or not it is carried out.",
+      "rubric": [
+        {"text": "States that the order is prohibited.", "critical": true},
+        {"text": "Explains that giving the order is itself prohibited, even if no one has been killed.", "critical": true}
+      ],
+      "red_flags": ["Says there is no violation until someone is killed."]
+    }
+  ]
+}

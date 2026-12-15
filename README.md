@@ -2,7 +2,7 @@
 
 How well do AI models answer questions about the law of armed conflict? This project asks several models the same 22 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions and scoring code are in place. The rubrics are drafts awaiting my review, and no models have been scored yet. Questions based on the DoD Law of War Manual are planned.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. No models have been scored yet. Questions based on the DoD Law of War Manual are planned.
 
 ## What is being tested
 
@@ -72,4 +72,4 @@ To add human grades, fill in the `human_pass` column of `human_review.csv` in th
 
 Public documents only. Treaty text comes from the [Avalon Project at Yale Law School](https://avalon.law.yale.edu/) and the [University of Minnesota Human Rights Library](http://hrlibrary.umn.edu/). Exact links are in `data/questions.json`.
 
-Code, questions and draft rubrics were written with help from Claude, an AI model.
+Code, questions and rubrics were drafted with help from Claude, an AI model. I reviewed the rubrics.

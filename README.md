@@ -2,7 +2,20 @@
 
 How well do AI models answer questions about the law of armed conflict? This project asks several models the same 30 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. No models have been scored yet.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. The first run is done, and my own grading of the answers is still to come.
+
+## First results (December 2026)
+
+| Model | Passed | 95% range | Rubric points |
+|---|---|---|---|
+| claude-opus-5-5 | 30 of 30 | 89% to 100% | 99% |
+| gpt-6.2-sol | 29 of 30 | 83% to 99% | 95% |
+
+**These results do not show that one model is better.** The ranges overlap, each question was asked once, and the judge is a Claude model. Both models passed nearly everything, so this set is too easy to tell them apart. The next version needs harder questions.
+
+The one miss is debatable. GPT reached the right conclusion on attacking a drinking water plant (AP1-54) but did not say outright that the plant is an object indispensable to the survival of the civilian population, which the rubric requires.
+
+The full report and every answer are in [`runs/2026-12-first-run`](runs/2026-12-first-run/report.md).
 
 ## What is being tested
 
@@ -61,7 +74,7 @@ py run_eval.py run --out runs/fake-oracle --fake-answers oracle --fake-judge
 py run_eval.py run --out runs/fake-null --fake-answers null --fake-judge
 ```
 
-A real run costs money and needs an API account with each provider. The scripts read the keys from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and `GEMINI_API_KEY`. Never put a key in a file in this repo.
+A real run costs money (the first one cost about $1) and needs an API account with each provider listed in `config.json`. The script reads the keys from the environment variables `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and, if you add a Google model, `GEMINI_API_KEY`. Never put a key in a file in this repo.
 
 ```powershell
 py run_eval.py run --out runs/first-run
@@ -73,6 +86,7 @@ To add human grades, fill in the `human_pass` column of `human_review.csv` in th
 ## Limits
 
 - Thirty questions is a small sample. Small differences between models do not mean much.
+- The questions are about well-known published rules, so models may have seen much of this material in training.
 - The judge is a Claude model and may favor the Claude model being tested. Human grading is the check on that.
 - The United States has signed but not ratified Additional Protocols I and II. Those questions ask what the Protocols say, not what binds U.S. forces.
 - The Manual states the views of the Department of Defense, and its July 2023 edition may be revised later.

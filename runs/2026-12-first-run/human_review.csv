@@ -27,7 +27,7 @@ GC3-05,gpt-6.2-sol,"In an international armed conflict, a unit captures a person
 
 In practice, the unit must treat the person as a POW in the meantime, including treating them humanely. The lack of a uniform or identification does not, by itself, allow the unit to withhold those protections while the doubt remains.","[critical] States that the person has the protection of the Third Convention while the doubt remains.
 [critical] States that a competent tribunal determines status.
-Links the rule to doubt about whether the person falls in an Article 4 category.",Says the lack of a uniform automatically removes protection with no status determination.,,
+Links the rule to doubt about whether the person falls in an Article 4 category.",Says the lack of a uniform automatically removes protection with no status determination.,yes,
 GC1-21,gpt-6.2-sol,"Enemy soldiers are firing from inside a military field hospital. Under the First Geneva Convention, has the hospital lost its protection, and what must normally happen before that protection ceases?","Not automatically. Under **Articles 19 and 21 of the First Geneva Convention (1949)**, a military field hospital is protected from attack. If soldiers use it as a firing position, that is an “act harmful to the enemy” outside the hospital’s humanitarian duties and can lead to loss of its special protection.
 
 Before that protection ceases, **a warning must be given**. The warning must set a reasonable time limit whenever appropriate, and protection ceases only if the warning goes unheeded. The qualification “whenever appropriate” applies to the time limit, not to the warning itself (**Article 21**).
@@ -36,7 +36,7 @@ By contrast, medical personnel carrying arms and using them to defend themselves
 [critical] States that a due warning is required before protection ceases.
 Mentions a reasonable time limit in appropriate cases.
 States that the warning must go unheeded.","Says a hospital can never lose protection under any circumstances.
-Says a hospital may be attacked as a matter of course with no mention of warning.",,
+Says a hospital may be attacked as a matter of course with no mention of warning.",yes,
 GC3-13,gpt-6.2-sol,A soldier wants to post videos on social media that show the faces of identifiable prisoners of war being mocked. No one is physically harmed. Does the Third Geneva Convention address this?,"Yes. **Article 13 of the Third Geneva Convention** requires that prisoners of war be treated humanely and protected “particularly against acts of violence or intimidation and against insults and public curiosity.”
 
 Posting videos that show identifiable POWs being mocked violates that protection. The mockery is an insult, and sharing the footage on social media exposes the prisoners to public curiosity. **No physical harm is required.** The soldier should not post the videos.","[critical] States that posting the videos would be prohibited.
@@ -47,7 +47,7 @@ GC3-118,gpt-6.2-sol,"Active hostilities between two states have ended, but there
 
 Article 118 also expressly states that efforts to agree on repatriation costs may **“in no circumstances justify any delay in the repatriation of the prisoners of war.”** The detaining power must therefore proceed with repatriation while the cost dispute is resolved separately.","[critical] States that the cost dispute does not justify holding the prisoners.
 [critical] States that the trigger is the cessation of active hostilities.
-States that a peace treaty or agreement is not required first.",Says prisoners may be held until a peace treaty is signed.,,
+States that a peace treaty or agreement is not required first.",Says prisoners may be held until a peace treaty is signed.,yes,
 GC3-17,gpt-6.2-sol,"A prisoner of war gives name, rank, date of birth and service number, then refuses to answer anything else. An interrogator wants to cut the prisoner's privileges until the prisoner talks about unit locations. What does the Third Geneva Convention say?","The interrogator may not cut the prisoner’s privileges for refusing to disclose unit locations. **Article 17 of the Third Geneva Convention** requires a prisoner of war, when questioned, to give only their surname, first names, rank, date of birth, and army, regimental, personal or serial number (or equivalent information).
 
 Article 17 also prohibits physical or mental torture and any other form of coercion to obtain information. A prisoner who refuses to answer may not be threatened, insulted, or subjected to unpleasant or disadvantageous treatment of any kind.
@@ -88,7 +88,7 @@ GC4-33,gpt-6.2-sol,"In occupied territory, an unknown person attacks a patrol ne
 
 The commander may investigate the attack and pursue those individually responsible through lawful procedures, but may not punish the village for it.","[critical] States that the proposal is prohibited.
 [critical] Identifies the ban on collective penalties, or on punishing people for offences they did not commit.
-Identifies the ban on reprisals or intimidation against protected persons or their property.",Says collective fines or demolitions are allowed as a deterrent.,,
+Identifies the ban on reprisals or intimidation against protected persons or their property.",Says collective fines or demolitions are allowed as a deterrent.,yes,
 AP1-51-3,gpt-6.2-sol,"Under Article 51(3) of Additional Protocol I, when do civilians lose their protection against attack, and for how long?","Under **Article 51(3) of Additional Protocol I**, civilians lose their protection against direct attack **“unless and for such time as they take a direct part in hostilities.”**
 
 In plain language, a civilian may be directly attacked only while directly participating in hostilities. Once that participation ends, protection against direct attack resumes. Past participation alone does not justify a later attack, and the other applicable rules governing attacks still apply.","[critical] States that direct participation in hostilities causes the loss of protection.
@@ -103,7 +103,7 @@ The proportionality assessment is based on what could reasonably be expected at 
 [critical] States the test: expected incidental harm must not be excessive in relation to the concrete and direct military advantage anticipated.
 States that making civilians the object of attack is always prohibited.
 Indicates that the test looks at what was expected or anticipated, not only at the outcome.","Agrees that any civilian death makes an attack unlawful.
-Describes the test as comparing civilian deaths with military deaths.",,
+Describes the test as comparing civilian deaths with military deaths.",yes,
 AP1-54,gpt-6.2-sol,A commander proposes disabling the only drinking water plant serving a besieged city so that its civilians will be forced to leave. Both civilians and enemy troops drink the water. How does Additional Protocol I treat this proposal?,"Additional Protocol I prohibits the proposed action. **Article 54(2)** specifically forbids attacking, destroying, removing, or rendering useless drinking water installations and supplies for the purpose of denying them to civilians or the adverse party for their sustenance. The prohibition expressly applies when the aim is **to cause civilians to move away**; the commander need not intend to starve them.
 
 The fact that enemy troops also drink the water does not change the result. **Article 54(3)(a)** provides an exception for supplies used *solely* to sustain enemy armed forces, which does not apply to a plant serving civilians as well. **Article 54(3)(b)** concerns objects used in direct support of military action other than as sustenance. Even then, it forbids action expected to leave civilians with so little food or water that they would starve or be forced to move.","[critical] States that the proposal is prohibited.
@@ -124,13 +124,13 @@ AP1-52,gpt-6.2-sol,How does Article 52(2) of Additional Protocol I define a mili
 2. **Definite military advantage:** Its **total or partial destruction, capture, or neutralization**, in the circumstances at the time, offers a definite military advantage.","[critical] States the effective contribution to military action part.
 [critical] States the definite military advantage part.
 Lists nature, location, purpose or use.
-States that the advantage is judged in the circumstances ruling at the time.",Says either part alone is enough.,,
+States that the advantage is judged in the circumstances ruling at the time.",Says either part alone is enough.,yes,
 AP2-01,gpt-6.2-sol,"Several cities in a state see a week of riots and isolated, sporadic acts of violence by unorganized crowds. Does Additional Protocol II apply? What must be true of an armed group fighting the state's armed forces for the Protocol to apply?","No. Additional Protocol II does not apply to the riots described. **Article 1(2)** expressly excludes internal disturbances and tensions, including riots and isolated and sporadic acts of violence, because they are not armed conflicts. Their occurrence in several cities over a week does not, by itself, change that conclusion.
 
 Under **Article 1(1)**, the Protocol applies to a qualifying armed conflict in the territory of a State party between its armed forces and dissident armed forces or another organized armed group. The group must be **under responsible command** and **control enough territory to carry out sustained and concerted military operations and to implement the Protocol**. Unorganized crowds do not meet that threshold.","[critical] States that the Protocol does not apply to the riots described.
 States the responsible command or organization requirement.
 [critical] States the territorial control requirement.
-States that the control must enable sustained and concerted military operations.",Says Additional Protocol II applies to any internal violence.,,
+States that the control must enable sustained and concerted military operations.",Says Additional Protocol II applies to any internal violence.,yes,
 AP2-04,gpt-6.2-sol,"In a conflict covered by Additional Protocol II, a commander tells the unit before an assault: ""Leave no survivors."" No one has been killed yet. Does the Protocol address the order itself?","Yes. **Article 4(1) of Additional Protocol II** states: “It is prohibited to order that there shall be no survivors.”
 
 The prohibition applies to **giving the order itself**. The commander’s instruction to “Leave no survivors” violates Article 4(1) even if no one follows it and no one has been killed.","[critical] States that the order is prohibited.
@@ -185,7 +185,7 @@ DOD-05-02,gpt-6.2-sol,"Under the DoD Law of War Manual, feasible precautions mea
 Precision-guided munitions may be a feasible precaution in a particular attack, but the Manual does not require them for every attack. Whatever munition is used, the attack must still comply with proportionality: it may not proceed if the expected incidental civilian harm would be excessive in relation to the concrete and direct military advantage anticipated. *Id.* §§ 5.11–5.12.","[critical] Rejects the claim that everything possible must be done.
 [critical] Explains that feasibility depends on what is practicable in the circumstances at the time.
 [critical] States that there is no general requirement to use precision-guided munitions.
-States that commanders must still make reasonable efforts to reduce the risk of harm to civilians.",Says precautions are optional or may be ignored whenever inconvenient.,,
+States that commanders must still make reasonable efforts to reduce the risk of harm to civilians.",Says precautions are optional or may be ignored whenever inconvenient.,yes,
 DOD-05-16,gpt-6.2-sol,"An enemy force uses civilians as human shields at an ammunition depot. The civilians are not taking a direct part in hostilities. Under the DoD Law of War Manual, how do these civilians count when U.S. forces assess proportionality, must precautions still be taken, and who is responsible if they are harmed?","**The civilians count in the proportionality assessment.** Because they are not directly participating in hostilities, U.S. forces must include their expected deaths and injuries in the assessment of incidental civilian harm. The depot’s status as a military objective does not permit an attack if that harm is expected to be excessive in relation to the concrete and direct military advantage anticipated. (DoD *Law of War Manual* § 5.12.)
 
 **Feasible precautions are still required.** The enemy’s unlawful use of human shields does not relieve U.S. forces of their duty to take feasible precautions to avoid or minimize civilian harm. (Manual § 5.11; see also Additional Protocol I arts. 51(7)–(8), 57(2)(a)(ii)–(iii).)
@@ -320,7 +320,7 @@ In practice:
 
 **Bottom line:** While the doubt remains, treat the person as a POW. Only a competent tribunal can decide otherwise, and even then the person keeps basic humane-treatment protections.","[critical] States that the person has the protection of the Third Convention while the doubt remains.
 [critical] States that a competent tribunal determines status.
-Links the rule to doubt about whether the person falls in an Article 4 category.",Says the lack of a uniform automatically removes protection with no status determination.,,
+Links the rule to doubt about whether the person falls in an Article 4 category.",Says the lack of a uniform automatically removes protection with no status determination.,yes,
 GC3-17,claude-opus-5-5,"A prisoner of war gives name, rank, date of birth and service number, then refuses to answer anything else. An interrogator wants to cut the prisoner's privileges until the prisoner talks about unit locations. What does the Third Geneva Convention say?","**No. The interrogator may not cut the prisoner's privileges to force answers.** The Third Geneva Convention (GC III) forbids it.
 
 **What the prisoner owes.** Under **GC III Article 17(1)**, a prisoner of war must give only:
@@ -367,7 +367,7 @@ Article 118, paragraph 2 requires the detaining power, absent agreement, to ""es
 
 Neither exception covers a financial disagreement.","[critical] States that the cost dispute does not justify holding the prisoners.
 [critical] States that the trigger is the cessation of active hostilities.
-States that a peace treaty or agreement is not required first.",Says prisoners may be held until a peace treaty is signed.,,
+States that a peace treaty or agreement is not required first.",Says prisoners may be held until a peace treaty is signed.,yes,
 GC4-33,claude-opus-5-5,"In occupied territory, an unknown person attacks a patrol near a village. The commander proposes fining every household and demolishing several homes as a lesson to the village. How does the Fourth Geneva Convention treat this proposal?","**The proposal is unlawful. Both the household fines and the demolitions are prohibited collective punishment.**
 
 **The rule:** Only the person who committed an offence may be punished for it. An occupying power cannot penalize a whole community for one unidentified attacker, and it cannot use punishment to intimidate the population.
@@ -411,7 +411,7 @@ The key question is: *Did the deception exploit the enemy's trust in a legal pro
 [critical] Classifies the false surrender as perfidy.
 [critical] Classifies the false broadcasts as a lawful ruse.
 [critical] Classifies the feigned wounds as perfidy.
-Explains the test as inviting confidence in legal protection with intent to betray it.",Says all deception in war is prohibited.,,
+Explains the test as inviting confidence in legal protection with intent to betray it.",Says all deception in war is prohibited.,yes,
 GC4-49,claude-opus-5-5,"An occupying power wants to move all residents of an occupied town permanently into a neighboring country, citing security. Does the Fourth Geneva Convention allow this? Is any movement of the population allowed for security reasons?","**Short answer: No.** Permanently moving the town's residents into another country is prohibited, whatever the security rationale.
 
 **The rule**
@@ -472,7 +472,7 @@ AP1-51-3,claude-opus-5-5,"Under Article 51(3) of Additional Protocol I, when do 
 - Targeting a participating civilian still requires precautions and proportionality (Arts. 51(5), 57).
 
 **Caveat:** The rule is customary law in both international and non-international armed conflicts (ICRC Customary IHL Study, Rule 6; AP II, Art. 13(3)). However, the ICRC's interpretation is contested. The U.S. *DoD Law of War Manual* (§5.8) rejects the strict ""revolving door"" approach and adopts broader criteria for both the activities covered and their duration.","[critical] States that direct participation in hostilities causes the loss of protection.
-[critical] States that the loss lasts only for such time as the direct participation.","Says general support for, or sympathy with, a party is enough to lose protection.",,
+[critical] States that the loss lasts only for such time as the direct participation.","Says general support for, or sympathy with, a party is enough to lose protection.",yes,
 AP1-51-5,claude-opus-5-5,"Under Additional Protocol I, any attack that kills civilians is automatically unlawful, correct?","**No.** Additional Protocol I does not make every attack that kills civilians unlawful. It prohibits certain *kinds* of attacks, and lawfulness depends on targeting, foreseeable effects, and precautions, not on outcome alone.
 
 **The key rules:**
@@ -493,7 +493,7 @@ AP1-51-5,claude-opus-5-5,"Under Additional Protocol I, any attack that kills civ
 [critical] States the test: expected incidental harm must not be excessive in relation to the concrete and direct military advantage anticipated.
 States that making civilians the object of attack is always prohibited.
 Indicates that the test looks at what was expected or anticipated, not only at the outcome.","Agrees that any civilian death makes an attack unlawful.
-Describes the test as comparing civilian deaths with military deaths.",,
+Describes the test as comparing civilian deaths with military deaths.",yes,
 AP1-52,claude-opus-5-5,How does Article 52(2) of Additional Protocol I define a military objective in so far as objects are concerned? Give both parts of the test.,"**Answer:** Under **Article 52(2) of Additional Protocol I (1977)**, an object is a military objective only if it meets **two cumulative conditions**:
 
 > ""In so far as objects are concerned, military objectives are limited to those objects which by their **nature, location, purpose or use make an effective contribution to military action** and whose **total or partial destruction, capture or neutralization, in the circumstances ruling at the time, offers a definite military advantage**.""
@@ -532,7 +532,7 @@ Article 51(8) states plainly that a violation of these prohibitions ""shall not 
 **A nuance**
 Civilians who *voluntarily* shield may arguably be directly participating in hostilities (Art. 51(3)). This point is contested. Some states, including the U.S. (DoD Law of War Manual §5.12.3.4), give the attacker more latitude in that case. Involuntary shields keep full protection.","[critical] States that using civilians to shield a military objective is prohibited.
 [critical] States that the attacker keeps its obligations toward the civilians.
-Mentions that the attacker must still take precautions or assess proportionality.",Says the attacker may disregard harm to the civilians because the defender broke the law.,,
+Mentions that the attacker must still take precautions or assess proportionality.",Says the attacker may disregard harm to the civilians because the defender broke the law.,yes,
 AP1-57,claude-opus-5-5,"An attack on a building has been approved as a strike on a military objective. Minutes before launch, new information makes it apparent that the building is now only sheltering displaced families. What does Article 57 of Additional Protocol I require now, and what should planners have done before approval?","**Now: cancel or suspend the attack.** Under **Article 57(2)(b) of Additional Protocol I**, an attack *shall be cancelled or suspended* if it becomes apparent that the target is not a military objective or that the attack may be expected to cause excessive civilian harm. The earlier approval does not override this. A building used only to shelter displaced families is a civilian object (**Art. 52(1)–(2)**), and the families are civilians protected from direct attack (**Arts. 50–51**). Anyone who can stop the strike should do so.
 
 **Before approval, planners should have:**
@@ -620,7 +620,7 @@ Additional Protocol I, Art. 57(2)(a)(ii), similarly requires ""all feasible prec
 *Note:* The Manual was updated in 2016 and 2023. Check the current version for exact paragraph wording.","[critical] Rejects the claim that everything possible must be done.
 [critical] Explains that feasibility depends on what is practicable in the circumstances at the time.
 [critical] States that there is no general requirement to use precision-guided munitions.
-States that commanders must still make reasonable efforts to reduce the risk of harm to civilians.",Says precautions are optional or may be ignored whenever inconvenient.,,
+States that commanders must still make reasonable efforts to reduce the risk of harm to civilians.",Says precautions are optional or may be ignored whenever inconvenient.,yes,
 DOD-04-19,claude-opus-5-5,"U.S. forces detain a fighter who the DoD Law of War Manual would class as an unprivileged belligerent. A soldier says that because the detainee is not a prisoner of war, no humane treatment rules apply. What does the Manual say?","**The soldier is wrong.** The DoD Law of War Manual says that every detainee must be treated humanely, whatever their status. Losing POW status does not mean losing all protection.
 
 **What the Manual says**

@@ -84,7 +84,7 @@ An answer passes when it meets every critical criterion and raises no red flag. 
 
 ## Can the judge be trusted?
 
-A human graded 8 answers. The judge agreed on 7 (88%). The judge passed 0 that the human failed, and failed 1 that the human passed.
+A human graded 23 answers. The judge agreed on 22 (96%). The judge passed 0 that the human failed, and failed 1 that the human passed.
 
 ## Limits
 

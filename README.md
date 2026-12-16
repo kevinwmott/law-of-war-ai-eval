@@ -2,7 +2,7 @@
 
 How well do AI models answer questions about the law of armed conflict? This project asks several models the same 30 questions, scores each answer against a written rubric, and produces a report.
 
-**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. The first run is done, and I have graded 8 of the 60 answers myself.
+**Status:** The questions, rubrics and scoring code are in place. I have reviewed the rubrics. The first run is done, and I have graded 23 of the 60 answers myself.
 
 ## First results (December 2026)
 
@@ -17,16 +17,19 @@ The one miss is debatable. GPT reached the right conclusion on attacking a drink
 
 ### My check on the judge
 
-I graded 8 of the 60 answers and agreed with the judge on 7. This is **not** a measure of how accurate the judge is:
+I graded 23 of the 60 answers and agreed with the judge on 22. This is **not** a measure of how accurate the judge is:
 
-- Claude picked the answers I graded. Three were picked because they looked questionable.
-- I was told how the judge had ruled on those three before I graded them, and I already knew that nearly every answer had passed.
-- I have not graded the other 52 answers.
+- Claude picked the first 8 answers I graded. Three were picked because they looked questionable, and I was told how the judge had ruled on those three before I graded them.
+- The other 15 were drawn at random from the ungraded answers. I did not see which model wrote them, but I already knew that nearly every answer had passed.
+- Claude checked all 23 of my grades against the rubrics afterward. It questioned only my AP1-54 pass, and I did not change any grades. Claude is not an independent reviewer here, because the judge and one of the tested models are also Claude models.
+- I have not graded the other 37 answers. The judge passed all of them.
 
-Claude also read all 60 answers and found two passing answers with mistakes the rubrics do not cover, based on the source text:
+Claude also read all 60 answers and checked some of them against the source text. It found four passing answers with mistakes the rubrics do not cover:
 
 - **AP1-50, Claude:** says the DoD Manual does not accept a firm presumption of civilian status. The July 2023 edition, section 5.4.3.2, says commanders must presume protection unless the available information indicates otherwise.
 - **GC3-17, Claude:** says a prisoner who withholds identifying information keeps the privileges of rank. Article 17 says those privileges may be restricted.
+- **AP1-51-3, Claude:** cites Part X of the ICRC guidance on direct participation in hostilities for the rule that travel to and from an act counts as part of it. That rule is in Part VI.
+- **DOD-05-02, GPT:** says the DoD Manual requires precautions to avoid, and in any event minimize, harm to civilians. That is the wording of Additional Protocol I. The Manual, section 5.2.3, says to reduce the risk of harm.
 
 A pass means an answer met the rubric, not that every sentence in it is right.
 
